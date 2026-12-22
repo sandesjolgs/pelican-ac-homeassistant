@@ -34,11 +34,14 @@ The board does not speak Modbus on this bus. It uses its own small protocol, wor
 
 You need Home Assistant OS on a 64-bit machine, with the Mosquitto broker and the MQTT integration.
 
-1. Go to **Settings → Apps → Install app**, open the menu at the top right, choose **Repositories** and add the URL of this repository.
-2. Find **Pelican AC** in the store and install it. It is built on your machine, which takes a few minutes.
-3. Select the serial port on the **Configuration** tab. The path under `/dev/serial/by-id/` is the most stable.
-4. Consider setting `read_only: true` the first time. The unit then shows up with sensors only.
-5. Start the app. The log should show `Serial open` and `MQTT connected`. The device appears under the MQTT integration.
+1. Open a termial window, localte the folder local_apps (on root level)
+2. Create a folder called pelican-ac
+3. Create/copy the 4 files in pelican_ac folder into it (onfig.yaml, Dockerfile, run.sh and pelican.py)
+4. Go to Settings -> apps -> Install app, Pelican AC should appear under Local apps, slick on it to install
+5. Select the serial port on the **Configuration** tab. The path under `/dev/serial/by-id/` is the most stable.
+6. Start the app. The log should show `Serial open` and `MQTT connected`. The device appears under the MQTT integration.
+
+This is how its done with : Home Assistant OS 18.5 on a Raspberry Pi 4 (64-bit), Core 2026.12.2, with Supervisor. If you have another setup, good luck!
 
 A ready-made dashboard card is in [docs/dashboard-card.yaml](docs/dashboard-card.yaml).
 
