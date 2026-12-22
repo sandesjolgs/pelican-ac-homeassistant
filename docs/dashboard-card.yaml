@@ -1,0 +1,44 @@
+type: vertical-stack
+cards:
+  - type: heading
+    heading: Ventilasjon
+    icon: mdi:hvac
+  - type: grid
+    columns: 2
+    square: false
+    cards:
+      - type: tile
+        entity: sensor.pelican_ac_supply_air
+        name: Tilluft
+        icon: mdi:thermometer-chevron-down
+        color: orange
+      - type: tile
+        entity: sensor.pelican_ac_extract_air
+        name: Fraluft
+        icon: mdi:thermometer-chevron-up
+        color: red
+      - type: tile
+        entity: number.pelican_ac_supply_fan_speed
+        name: Tilluftvifte
+        icon: mdi:fan-chevron-down
+        hide_state: true
+        features:
+          - type: numeric-input
+            style: buttons
+      - type: tile
+        entity: number.pelican_ac_extract_fan_speed
+        name: Fraluftvifte
+        icon: mdi:fan-chevron-up
+        hide_state: true
+        features:
+          - type: numeric-input
+            style: buttons
+  - type: tile
+    entity: switch.pelican_ac_boost
+    name: Boost
+    icon: mdi:fan-plus
+    color: blue
+    hide_state: true
+    features_position: inline
+    features:
+      - type: toggle
