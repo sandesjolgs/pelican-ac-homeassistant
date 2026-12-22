@@ -15,8 +15,6 @@ The board does not speak Modbus on this bus. It uses its own small protocol, wor
 | Switches | Heat regulation, heat recovery rotor, humidity control, boost |
 | Select | Heat recovery defrost setpoint |
 
-"After heat recovery", "Heating coil gain" and "Heat recovery efficiency" are also published, but do not trust them. They use a byte (`e6[5]`) that did not match real measurements.
-
 ## Hardware
 
 - A USB–RS485 adapter. A CH343-based one was used here.
