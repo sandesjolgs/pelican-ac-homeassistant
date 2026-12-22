@@ -1,6 +1,6 @@
 # Pelican AC for Home Assistant
 
-Read and control an Exvent/Enervent **Pelican AC** ventilation unit (control board PC115, about 2003–2008) from Home Assistant, same plugs as the wall panel uses.
+Read and control an Exvent/Enervent **Pelican AC** ventilation unit (control board PC115, about 2003–2008) from Home Assistant, with USB–RS485 adapter connected to the same plugs as the wall panel uses.
 
 The board uses its own small protocol, worked out by listening to the panel. The full description is in [docs/protocol.md](docs/protocol.md).
 
