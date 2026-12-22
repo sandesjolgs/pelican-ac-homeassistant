@@ -29,7 +29,6 @@ The board does not speak Modbus on this bus. It uses its own small protocol, wor
 | GND | GND |
 | – | **+24V: leave alone** |
 
-The panel's own wires stay in the terminal. Do not use the small RS-485 connector above it: that gave only garbage here.
 
 ## Install the app
 
