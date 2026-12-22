@@ -37,7 +37,7 @@ You need Home Assistant OS on a 64-bit machine, with the Mosquitto broker and th
 1. Open a termial window, localte the folder local_apps (on root level)
 2. Create a folder called pelican-ac
 3. Create/copy the 4 files in pelican_ac folder into it (onfig.yaml, Dockerfile, run.sh and pelican.py)
-4. Go to Settings -> apps -> Install app, Pelican AC should appear under Local apps, slick on it to install
+4. Go to Settings -> apps -> Install app, Pelican AC should appear under Local apps, click on it to install
 5. Select the serial port on the **Configuration** tab. The path under `/dev/serial/by-id/` is the most stable.
 6. Start the app. The log should show `Serial open` and `MQTT connected`. The device appears under the MQTT integration.
 
