@@ -1,8 +1,8 @@
 # Pelican AC for Home Assistant
 
-Read and control an Exvent/Enervent **Pelican AC** ventilation unit (control board PC115, about 2003–2008) from Home Assistant, over the RS-485 bus the wall panel uses.
+Read and control an Exvent/Enervent **Pelican AC** ventilation unit (control board PC115, about 2003–2008) from Home Assistant, same plugs as the wall panel uses.
 
-The board does not speak Modbus on this bus. It uses its own small protocol, worked out by listening to the panel. The full description is in [docs/protocol.md](docs/protocol.md).
+The board uses its own small protocol, worked out by listening to the panel. The full description is in [docs/protocol.md](docs/protocol.md).
 
 > **Use at your own risk.** This is not made or supported by Exvent, Enervent or Zehnder. It has been tested on one unit: a Pelican ACW-CG from 2006 with PC115 V1.52. The control box contains 230 V. Unplug the unit before you open it.
 
