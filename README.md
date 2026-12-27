@@ -43,6 +43,8 @@ This is how its done with : Home Assistant OS 18.5 on a Raspberry Pi 4 (64-bit),
 
 A ready-made dashboard card is in [docs/dashboard-card.yaml](docs/dashboard-card.yaml).
 
+More info on the process here : https://www.hjemmeautomasjon.no/forums/topic/13722-slik-fikk-jeg-et-ventilasjonsanlegg-fra-2006-inn-i-home-assistant-med-god-hjelp-fra-claude
+
 ## Tools
 
 The scripts in `tools/` were used to work out the protocol. They are useful if you have another board version. Run `pip install -r tools/requirements.txt` first.
