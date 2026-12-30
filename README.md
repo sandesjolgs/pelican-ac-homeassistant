@@ -17,7 +17,7 @@ The board does not speak Modbus on this bus. It uses its own small protocol, wor
 | Select | Heat recovery defrost setpoint |
 | Button | Clear alarms |
 
-New in 1.1.0, from the manufacturer's bus description and tested only against a simulated unit so far: alarms and Clear alarms, boost amount and duration, humidity limit, efficiency and status from the unit itself. If the unit goes quiet for 60 seconds, all entities become unavailable.
+New in 1.1.0, from the manufacturer's bus description: alarms and Clear alarms, boost amount and duration, humidity limit, efficiency and status from the unit itself. Boost, boost duration and the humidity limit have been tried on a real unit. The alarms and Clear alarms have only been tested against a simulated one, because the real unit had no active alarms. If the unit goes quiet for 60 seconds, all entities become unavailable.
 
 "Heating valve" shows what the unit asks for. It cannot see a valve that is held open by hand.
 

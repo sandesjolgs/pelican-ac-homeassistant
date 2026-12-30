@@ -50,7 +50,7 @@ A real byte `80`–`83` inside a frame is sent as `82` followed by the inverted 
 | `3e` | overpressure speeds and minutes, flags | Boost: flag 6 = on, 2 = off. Flag bits: 0 overpressure enabled, 1 constant pressure enabled, 2 boost, 3 start overpressure. Send the other settings back unchanged |
 | `50` | limit, interval, 0 / 1 | Humidity control off / on |
 | `64` | the whole `ed` block | Service settings. The panel sends this when you leave the service menu |
-| `53` | amount, minutes | Boost amount and duration (10–240) * |
+| `53` | amount, minutes | Boost amount and duration (10–240, step 10). Duration confirmed on the unit |
 | `6e` | none | Clear alarms * |
 
 Commands `46` and `64` write a whole block. Read the page first, change one value, and send the rest back unchanged. The panel's language is stored in the panel and is not sent.
