@@ -10,12 +10,16 @@ The board does not speak Modbus on this bus. It uses its own small protocol, wor
 
 | Type | Entities |
 |---|---|
-| Sensors | Supply, extract, exhaust and outdoor air, return water, humidity, actual fan speeds |
-| Numbers | Supply and extract fan speed (1–8), supply air setpoint (15–25 °C), HRW summer limit |
+| Sensors | Supply, extract, outdoor and exhaust air, air after heat recovery, return water, humidity, actual fan speeds, heat recovery efficiency, heating valve, active alarms |
+| Binary sensors | One per alarm, filter reminder, rotor running, heating active, frost protection |
+| Numbers | Supply and extract fan speed (1–8), supply air setpoint (15–25 °C), HRW summer limit, boost amount and duration, humidity limit |
 | Switches | Heat regulation, heat recovery rotor, humidity control, boost |
 | Select | Heat recovery defrost setpoint |
+| Button | Clear alarms |
 
-"After heat recovery", "Heating coil gain" and "Heat recovery efficiency" are also published, but do not trust them. They use a byte (`e6[5]`) that did not match real measurements.
+New in 1.1.0, from the manufacturer's bus description and tested only against a simulated unit so far: alarms and Clear alarms, boost amount and duration, humidity limit, efficiency and status from the unit itself. If the unit goes quiet for 60 seconds, all entities become unavailable.
+
+"Heating valve" shows what the unit asks for. It cannot see a valve that is held open by hand.
 
 ## Hardware
 
